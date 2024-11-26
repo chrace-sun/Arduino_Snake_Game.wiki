@@ -18,12 +18,6 @@ Left: Face left if possible
 
 The snake grows by exactly 1 unit,each time it consumes an apple, therefore the highest score is a 64 on a 8x8 LED matrix.
 
-The snake dies if it runs into itself or the scre
-
-## Gameplay
-
-The snake grows by exactly 1 unit,each time it consumes an apple, therefore the highest score is a 64 on a 8x8 LED matrix.
-
-The snake dies if it runs into itself or the scen border.
+The snake dies if it runs into itself or the sceen border.
 
 Impress your friends by filling up the grid!
